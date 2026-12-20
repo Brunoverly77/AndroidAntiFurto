@@ -1,0 +1,15 @@
+.gradle/
+.gradle-local/
+local.properties
+**/build/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+.env
+.env.*
+/windows/bin/
+/windows/*.exe
+/publicacao/*.exe
+/publicacao/*.apk

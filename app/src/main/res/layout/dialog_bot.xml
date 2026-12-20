@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:labelFor="@+id/token" android:text="@string/token_hint" android:textStyle="bold" />
+    <EditText android:id="@+id/token" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/token_hint" android:inputType="textPassword" android:importantForAutofill="no"
+        android:saveEnabled="false" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:labelFor="@+id/chat" android:text="@string/bot_chat_label"
+        android:textStyle="bold" />
+    <EditText android:id="@+id/chat" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/chat_id_hint" android:inputType="numberSigned" android:importantForAutofill="no"
+        android:saveEnabled="false" />
+    <Button android:id="@+id/remote_recovery" style="@style/Action"
+        android:text="@string/enable_remote_recovery" android:visibility="gone" />
+</LinearLayout>

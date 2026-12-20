@@ -1,0 +1,100 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp"
+        android:paddingTop="16dp" android:paddingBottom="8dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:layout_width="36dp" android:layout_height="36dp"
+                android:importantForAccessibility="no" android:src="@drawable/ic_shield" />
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:layout_marginStart="10dp" android:text="@string/app_name"
+                android:textColor="#82E8BE" android:textSize="17sp" android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="12dp"
+            android:background="@drawable/panel" android:padding="4dp">
+            <Button android:id="@+id/tab_dashboard" style="@style/TabAction"
+                android:text="@string/tab_dashboard" />
+            <Button android:id="@+id/tab_tests" style="@style/TabAction"
+                android:text="@string/tab_tests" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView android:id="@+id/tab_scroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="24dp">
+            <LinearLayout android:id="@+id/dashboard_page" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView style="@style/PageTitle" android:text="@string/dashboard_title" />
+                <LinearLayout style="@style/Panel">
+                    <Switch android:id="@+id/protection_switch"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:minHeight="48dp" android:showText="false"
+                        android:text="@string/protection_switch" android:textSize="19sp"
+                        android:textStyle="bold" android:switchPadding="14dp" />
+                    <TextView android:id="@+id/protection_status" style="@style/PanelDetails"
+                        android:accessibilityLiveRegion="polite" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Panel">
+                    <TextView style="@style/SectionTitle" android:text="@string/permissions_title" />
+                    <TextView android:id="@+id/permissions" style="@style/PanelDetails" />
+                    <Button android:id="@+id/authorize" style="@style/PrimaryAction"
+                        android:text="@string/configure_permissions" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Panel">
+                    <TextView style="@style/SectionTitle" android:text="@string/telegram_title" />
+                    <TextView android:id="@+id/botStatus" style="@style/PanelDetails" />
+                    <Button android:id="@+id/configure" style="@style/Action" android:text="@string/configure_bot" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Panel">
+                    <TextView style="@style/SectionTitle" android:text="@string/history_title" />
+                    <TextView android:id="@+id/history" style="@style/PanelDetails" android:textIsSelectable="true" />
+                    <Button android:id="@+id/clear" style="@style/Action" android:text="@string/clear_history" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/tests_page" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/PageTitle" android:text="@string/tab_tests" />
+
+                <LinearLayout style="@style/Panel">
+                    <TextView style="@style/SectionTitle" android:text="@string/message_test_title" />
+                    <TextView android:id="@+id/message_result" style="@style/TestResult"
+                        android:accessibilityLiveRegion="polite" />
+                    <Button android:id="@+id/test" style="@style/Action" android:text="@string/test_notification" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Panel">
+                    <TextView style="@style/SectionTitle" android:text="@string/full_test_title" />
+                    <TextView style="@style/TestLabel" android:text="@string/photo_result_title" />
+                    <TextView android:id="@+id/photo_result" style="@style/TestResult"
+                        android:accessibilityLiveRegion="polite" />
+                    <ImageView android:id="@+id/test_photo_preview"
+                        android:layout_width="match_parent" android:layout_height="200dp"
+                        android:layout_marginBottom="8dp" android:scaleType="fitCenter"
+                        android:contentDescription="@string/test_photo_preview"
+                        android:visibility="gone" />
+                    <TextView style="@style/TestLabel" android:text="@string/location_result_title" />
+                    <TextView android:id="@+id/location_result" style="@style/TestResult"
+                        android:accessibilityLiveRegion="polite" />
+                    <TextView android:id="@+id/location_coordinates" style="@style/TestResult"
+                        android:textIsSelectable="true" android:visibility="gone" />
+                    <Button android:id="@+id/open_test_map" style="@style/Action"
+                        android:text="@string/open_test_map" android:visibility="gone" />
+                    <TextView android:id="@+id/location_accuracy_hint" style="@style/PanelDetails"
+                        android:text="@string/location_accuracy_hint" android:visibility="gone" />
+                    <Button android:id="@+id/full_test" style="@style/PrimaryAction" android:text="@string/full_test" />
+                </LinearLayout>
+                <TextView android:id="@+id/tests_setup_hint" style="@style/PanelDetails"
+                    android:text="@string/tests_setup_hint" android:visibility="gone" />
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+</LinearLayout>

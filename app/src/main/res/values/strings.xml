@@ -1,0 +1,30 @@
+<resources>
+    <string name="pin_admin_description">Receber o aviso de tentativa de desbloqueio incorreta do Android.</string>
+    <string name="dashboard_title">Painel de segurança</string>
+    <string name="protection_switch">Proteção automática</string>
+    <string name="permissions_title">Permissões</string>
+    <string name="configure_permissions">Configurar permissões</string>
+    <string name="telegram_title">Alertas no Telegram</string>
+    <string name="configure_bot">Configurar bot</string>
+    <string name="edit_bot">Editar bot</string>
+    <string name="token_saved_hint">Token salvo · deixe vazio para manter</string>
+    <string name="bot_chat_label">ID da conversa</string>
+    <string name="enable_remote_recovery">Ativar localização pelo Telegram</string>
+    <string name="disable_remote_recovery">Desativar localização pelo Telegram</string>
+    <string name="test_notification">Testar mensagem</string>
+    <string name="full_test">Testar foto e localização</string>
+    <string name="tab_dashboard">Painel</string>
+    <string name="tab_tests">Testes</string>
+    <string name="message_test_title">Mensagem de teste</string>
+    <string name="full_test_title">Teste completo</string>
+    <string name="photo_result_title">Foto frontal</string>
+    <string name="test_photo_preview">Prévia da foto frontal deste teste</string>
+    <string name="location_result_title">Localização</string>
+    <string name="open_test_map">Abrir no mapa</string>
+    <string name="location_accuracy_hint">A margem indica a incerteza ao redor do pino no mapa.</string>
+    <string name="tests_setup_hint">Configure o bot na aba Painel para enviar os testes.</string>
+    <string name="history_title">Histórico de eventos</string>
+    <string name="clear_history">Limpar histórico</string>
+    <string name="token_hint">Token do bot</string>
+    <string name="chat_id_hint">ID numérico do chat</string>
+</resources>
